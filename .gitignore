@@ -1,0 +1,34 @@
+# Local environments and secrets
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Runtime files
+input/
+workspace/
+assets/
+drafts/
+output/
+logs/
+rollback/
+models/
+.cache/
+environment_progress.json
+environment_report.json
+rollback_report.json
+config.local.json
+config.json
+*.mp4
+*.mov
+*.wav
+*.srt
+*.zip
+*.exe
+*.msi
+*.bin
+*.safetensors
