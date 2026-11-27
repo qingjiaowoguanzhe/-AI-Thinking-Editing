@@ -1,8 +1,9 @@
 ---
 name: video-clipping-environment-setup
-description: Use for phase 1 of a local AI video-editing workflow on Windows: inspect dependencies, reuse compatible tools, install missing components with consent, validate functionality, report environment status, and handle cancellation and rollback.
+description: >
+  Use for phase 1 of a local AI video-editing workflow on Windows. Inspect dependencies, reuse compatible tools, install missing components with consent, validate functionality, report environment status, and handle cancellation and rollback.
 ---
-# 第一阶段：基础环境检查与软件部署 V1.1
+# 第一阶段：基础环境检查与软件部署 V1.1.1
 
 ## 执行原则
 以 Codex 为控制中心，部署 Python、FFmpeg、FFprobe、faster-whisper、Jianying Editor Skill 和剪映专业版所需环境。严格执行第0至3步；全局取消机制优先于常规流程。仅在具备本地命令执行能力的环境中执行；否则说明限制，不虚构结果。所有测试、路径、容量和费用均以实际证据为准。默认使用中文交流。
