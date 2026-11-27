@@ -1,12 +1,12 @@
 # AI思考剪辑 / AI Thinking Editing
 
-项目版本：V0.1.0（开发预览）
+项目版本：V0.1.1（开发预览）
 
 面向 Windows 的 Codex 驱动 AI 视频剪辑工作流：原始视频 → FFprobe/FFmpeg → faster-whisper → Codex 内容分析 → 结构化剪辑计划 → Jianying Editor Skill → 剪映可编辑草稿。
 
 ## 当前进度
 
-第一阶段 [基础环境检查与软件部署 V1.1](skills/video-clipping-environment-setup/SKILL.md) 已完成规则设计；本地运行、实时中断及回滚尚未完成验证。其余阶段待开发。
+第一阶段 [基础环境检查与软件部署 V1.1.1](skills/video-clipping-environment-setup/SKILL.md) 已完成规则设计；本地运行、实时中断及回滚尚未完成验证。其余阶段待开发。
 
 ## 使用方法
 
